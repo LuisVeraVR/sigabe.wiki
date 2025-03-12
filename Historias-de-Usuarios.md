@@ -1,5 +1,3 @@
-# Historias de Usuario
-
 ## Administrador (Bibliotecario)
 
 ### HU1: Gestión del Catálogo
@@ -30,7 +28,7 @@ Como administrador, quiero registrar el préstamo de libros a los usuarios indic
 
 Como administrador, quiero consultar la información básica de los usuarios, para poder administrar adecuadamente el acceso y permisos.
 
-# Historias de usuario para Usuario (Estudiante)
+### Estudiante
 
 ### HU8: Registro de usuario
 
