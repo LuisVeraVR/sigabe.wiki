@@ -1,3 +1,5 @@
 ## [Sesion discusión puntos de esfuerzo](https://drive.google.com/file/d/1MM4IV8ZiR8YawLtmXg_hNCMfI29d1iNO/view?usp=sharing)
 
 ## [Sesion Estimacion de Horas](https://drive.google.com/file/d/1NnqPPBmZ1W8wYLeZ7_ENVxK_kmoJEgW-/view?usp=sharing)
+calculo de velocidad
+https://docs.google.com/spreadsheets/d/1WFJweA39fmvqadK1A4NAxKpdg3yUqLbc/edit?usp=drive_link&ouid=117657227002158275527&rtpof=true&sd=true
