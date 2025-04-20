@@ -46,3 +46,5 @@ Como estudiante, quiero acceder a mi perfil personal donde pueda visualizar mi i
 
 Como estudiante, quiero acceder a mi perfil para visualizar los libros que he prestado y las fechas límites de devolución, facilitando así el seguimiento de mis responsabilidades.
 
+# Mapa de Historias de usuario
+![image](https://github.com/user-attachments/assets/1c36fd8c-d274-45d6-94f1-8e7bc13f454c)
