@@ -5,3 +5,6 @@ calculo de velocidad
 https://docs.google.com/spreadsheets/d/1WFJweA39fmvqadK1A4NAxKpdg3yUqLbc/edit?usp=drive_link&ouid=117657227002158275527&rtpof=true&sd=true
 
 enlace a jira https://unicatolica-team-jts3wdem.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
+
+Videos explicativos
+Manuel Rendon: https://drive.google.com/file/d/1JeIf4cKL8PlTgkSb-afl2cOII-9cu7IS/view?usp=sharing
