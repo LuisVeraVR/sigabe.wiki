@@ -4,10 +4,6 @@
 
 Como administrador, quiero poder agregar, modificar, eliminar y actualizar la información de los libros en el catálogo para mantenerlo siempre actualizado y organizado.
 
-### HU2: Búsqueda avanzada
-
-Como administrador, quiero realizar búsquedas rápidas y eficientes en el catálogo utilizando filtros por autor, título, categoría o disponibilidad para localizar fácilmente los libros.
-
 ### HU3: Estado del libro
 
 Como administrador, quiero modificar el estado de un libro (disponible o en préstamo) para controlar su disponibilidad en tiempo real.
