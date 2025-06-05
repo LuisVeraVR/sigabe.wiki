@@ -116,7 +116,8 @@ SIGABE está compuesto por dos repositorios principales:
 
 ### 🎞️ video retrospectiva (Start-Stop-More-Less)
 
-- [[VIDEO GRUPAL] (https://drive.google.com/file/d/1DXAp6OGRsm05wvIMJww1PvA0wwJlxo5d/view?usp=sharing)
+- VIDEO GRUPAL : https://drive.google.com/file/d/1DXAp6OGRsm05wvIMJww1PvA0wwJlxo5d/view?usp=sharing
+
 
 👨‍💻 **Wiki mantenida por:** Luis Vera VR
 📅 **Última actualización:** Mayo 2025
