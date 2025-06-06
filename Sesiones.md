@@ -6,5 +6,7 @@ https://docs.google.com/spreadsheets/d/1WFJweA39fmvqadK1A4NAxKpdg3yUqLbc/edit?us
 
 enlace a jira https://unicatolica-team-jts3wdem.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
 
+Exposicion: https://drive.google.com/file/d/12hs7wpA181DE-myjMl7t2MI1T9zY4rri/view?usp=sharing
+
 Videos explicativos
 Manuel Rendon: https://drive.google.com/file/d/1JeIf4cKL8PlTgkSb-afl2cOII-9cu7IS/view?usp=sharing
